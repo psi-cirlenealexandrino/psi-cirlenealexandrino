@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Cirlene Alexandrino | Psicóloga</title>
+<meta content="Atendimento psicológico com plano terapêutico e acolhimento. Online por videochamada, atendimento domiciliar sob consulta e atendimento para brasileiros no exterior." name="description"/>
+<meta content="#00413D" name="theme-color"/>
+<meta content="Cirlene Alexandrino | Psicóloga" property="og:title"/>
+<meta content="Atendimento psicológico com plano terapêutico e acolhimento. Online, domiciliar sob consulta e brasileiros no exterior." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="consultorio-1.png" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+      /* Paleta */
+      --teal:#00413D;
+      --terracotta:#CA9375;
+      --sand:#E9D9BF;
+      --cream:#F7F4EF;
+      --white:#FFFFFF;
+
+      --bg: var(--cream);
+      --card: var(--white);
+      --text:var(--teal);
+      --muted: rgba(0,65,61,.72);
+      --border: rgba(0,65,61,.14);
+      --shadow: 0 18px 44px rgba(0,0,0,.10);
+
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      --font-serif:"Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+
+      --radius: 26px;
+      --radius-sm: 18px;
+      --max: 1120px;
+
+      --lh: 1.7;
+      --lh-tight: 1.12;
+      --tracking: -0.02em;
+
+      --section: 92px;
+      --section-sm: 74px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: var(--font-sans);
+      color:var(--text);
+      background:
+        radial-gradient(900px 520px at 12% 0%, rgba(202,147,117,.22), transparent 60%),
+        radial-gradient(900px 520px at 100% 10%, rgba(0,65,61,.14), transparent 55%),
+        linear-gradient(180deg, var(--bg), #ffffff 55%, var(--bg));
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+    a{color:inherit}
+    img{max-width:100%; display:block}
+    .container{max-width:var(--max); margin:0 auto; padding:0 22px}
+
+    /* Header */
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background: rgba(247,244,239,.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0,65,61,.12);
+    }
+    .topbar-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:12px 0;
+      min-height: 64px;
+    }
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+    .brand-photo{
+      width:38px; height:38px; border-radius:999px; object-fit:cover;
+      border:1px solid rgba(0,65,61,.16);
+      box-shadow: 0 10px 18px rgba(0,0,0,.10);
+    }
+    .brand-text strong{
+      display:block;
+      font-family: var(--font-serif);
+      font-weight:650;
+      letter-spacing: var(--tracking);
+      line-height:1.05;
+      font-size:14px;
+    }
+    .brand-text span{display:block; color:var(--muted); font-size:12px; margin-top:2px}
+
+    .nav{display:flex; gap:10px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+    .nav a{
+      text-decoration:none;
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.01em;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:999px;
+    }
+    .nav a:hover{background: rgba(0,65,61,.06); color: var(--text)}
+
+    /* Buttons */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:12px 18px;
+      border-radius:999px;
+      font-weight:700;
+      letter-spacing:.01em;
+      text-decoration:none;
+      border:1px solid transparent;
+      transition:.2s ease;
+      white-space:nowrap;
+      font-size:14px;
+    }
+    .btn-primary{background:var(--teal); color:#fff; box-shadow: 0 12px 26px rgba(0,0,0,.12);}
+    .btn-primary:hover{transform:translateY(-1px); filter:brightness(1.03)}
+    .btn-accent{background:var(--terracotta); color:#fff; box-shadow: 0 12px 26px rgba(202,147,117,.22);}
+    .btn-accent:hover{transform:translateY(-1px); filter:brightness(1.03)}
+    .btn-ghost{background:transparent; color:var(--text); border-color: rgba(0,65,61,.18)}
+    .btn-ghost:hover{background: rgba(202,147,117,.12); border-color: rgba(202,147,117,.35)}
+
+    /* Sections */
+    section{padding: var(--section) 0}
+    .section-soft{
+      background: rgba(233,217,191,.26);
+      border-top:1px solid var(--border);
+      border-bottom:1px solid var(--border);
+    }
+
+    h1,h2,h3{font-family: var(--font-serif); letter-spacing: var(--tracking)}
+    h1{font-size: clamp(36px, 4.2vw, 58px); line-height: 1.02; margin: 0 0 14px; font-weight: 650;}
+    .section-title{margin:0 0 10px; font-size: clamp(24px, 2.6vw, 36px); line-height: var(--lh-tight); font-weight: 600;}
+    .lead{margin:0; color:var(--muted); line-height: var(--lh); font-size:16px; max-width: 84ch}
+
+    .eyebrow{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 14px; border-radius:999px;
+      background: rgba(202,147,117,.14);
+      border:1px solid rgba(202,147,117,.30);
+      font-size: 13px; font-weight: 650; letter-spacing:.01em;
+      color: var(--text);
+    }
+    .divider{width:64px; height:2px; background: rgba(0,65,61,.18); border-radius:999px; margin:10px 0 0}
+
+    /* Hero background (template feel) */
+    .hero{
+      filter: brightness(1.06);
+      position: relative;
+      background-image: url('consultorio-1-fundo.png');
+      background-size: cover;
+      background-position: 70% center;
+      background-repeat: no-repeat;
+      padding: 120px 0 140px;
+      color: #fff;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: linear-gradient(90deg, rgba(0,65,61,.70) 0%, rgba(0,65,61,.48) 45%, rgba(0,65,61,.12) 100%);
+    }
+    .hero .container{position: relative; z-index: 2}
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 26px;
+      align-items:center;
+    }
+    .hero p{margin:0 0 18px; color: rgba(255,255,255,.92); line-height: var(--lh); font-size:17px; max-width: 70ch}
+    .hero h1{color:#fff}
+    .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-top: 18px}
+    .badges{display:flex; gap:12px; flex-wrap:wrap; margin-top: 18px}
+    .badge{
+      background: rgba(255,255,255,.14);
+      border:1px solid rgba(255,255,255,.30);
+      padding:8px 12px;
+      border-radius:999px;
+      font-size:13px;
+      color:#fff;
+    }
+    .hero-stats{
+      margin-top: 18px;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+      max-width: 720px;
+    }
+    .stat{
+      background: rgba(255,255,255,.96);
+      border:1px solid rgba(0,65,61,.14);
+      border-radius: 18px;
+      padding:14px 16px;
+      box-shadow: 0 14px 30px rgba(0,0,0,.12);
+      color: var(--text);
+    }
+    .stat strong{display:block; font-size:14px; color: var(--text)}
+    .stat span{display:block; color:var(--muted); font-size:13px; margin-top:6px; line-height:1.45}
+
+    /* Cards / grids */
+    .grid-3{margin-top: 26px; display:grid; grid-template-columns: repeat(3, 1fr); gap:20px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding:20px;
+      box-shadow: 0 14px 30px rgba(0,0,0,.08);
+    }
+    .card h3{margin:0 0 10px; font-size:18px; line-height:1.15; font-weight:650}
+    .card p{margin:0; color:var(--muted); line-height: var(--lh); font-size: 14.5px}
+
+    /* Split blocks */
+    .split{margin-top: 28px; display:grid; grid-template-columns: 1.05fr .95fr; gap: 26px; align-items:center}
+    .split.reverse{grid-template-columns: .95fr 1.05fr}
+    .panel{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      color: var(--text);
+    }
+    .panel h3{margin:0 0 12px; font-size: 20px; line-height: 1.15; font-weight: 650}
+    .panel p{margin:0; color:var(--muted); line-height: var(--lh); font-size: 15px}
+    .panel ul{margin:14px 0 0; padding-left: 18px; color:var(--muted); line-height: var(--lh); font-size: 14.5px}
+    .img-card{
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      background: var(--card);
+    }
+    .img-card img{width:100%; height: 520px; object-fit: cover; display:block}
+    .mirror{transform: scaleX(-1);}
+
+    /* Numbers */
+    .numbers{
+      margin-top: 26px;
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:20px;
+    }
+    .number{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: 18px;
+      padding:18px 18px 16px;
+      box-shadow: 0 14px 30px rgba(0,0,0,.08);
+    }
+    .number b{display:block; font-family: var(--font-serif); font-size:18px; font-weight:650; letter-spacing: var(--tracking); color: var(--text); line-height:1.15}
+    .number span{display:block; margin-top:6px; color:var(--muted); font-size:14.5px; line-height:1.45}
+
+    /* FAQ */
+    .faq{margin-top: 26px; display:grid; gap:12px; max-width: 980px}
+    details{background: var(--card); border:1px solid var(--border); border-radius: 16px; padding: 14px 16px; box-shadow: 0 12px 24px rgba(0,0,0,.06)}
+    summary{cursor:pointer; font-weight:800; list-style:none; display:flex; justify-content:space-between; gap:12px; color: var(--text)}
+    summary::-webkit-details-marker{display:none}
+    details p{margin:10px 0 0; color:var(--muted); line-height: var(--lh); font-size:14px}
+
+    /* Footer */
+    footer{
+      padding:26px 0;
+      text-align:center;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      background: rgba(247,244,239,.70);
+    }
+
+    /* Safeguard: readability outside hero */
+    main section:not(.hero){ color: var(--text); }
+    main section:not(.hero) h1,
+    main section:not(.hero) h2,
+    main section:not(.hero) h3{ color: var(--text); }
+    main section:not(.hero) p,
+    main section:not(.hero) li{ color: var(--muted); }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      section{padding: var(--section-sm) 0}
+      .hero{
+      filter: brightness(1.06);padding: 90px 0 100px; background-position: 82% center}
+      .hero-grid, .split, .split.reverse{grid-template-columns: 1fr; gap:18px}
+      .grid-3{grid-template-columns: 1fr}
+      .numbers{grid-template-columns: 1fr 1fr}
+      .hero-stats{grid-template-columns: 1fr}
+      .img-card img{height: 360px}
+      .panel{padding: 20px}
+      .nav{display:none}
+    }
+    
+    main section.section-soft{
+      background: rgba(233,217,191,.32);
+      border-top: 1px solid rgba(0,65,61,.08);
+      border-bottom: 1px solid rgba(0,65,61,.08);
+    }
+/* Section backgrounds (alternating stronger) */
+main section:not(.hero){
+  background: #ffffff;
+  border-top: 1px solid rgba(0,65,61,.10);
+}
+main section.section-soft{
+  background: #E9D9BF;
+  border-top: 1px solid rgba(0,65,61,.12);
+  border-bottom: 1px solid rgba(0,65,61,.12);
+}
+    /* Typography wrapping refinements (avoid orphans/widows where supported) */
+    h1, h2, h3{ text-wrap: balance; }
+    p, li{ text-wrap: pretty; }
+  
+
+/* Responsive polish (tablet/mobile) */
+.menu-btn{
+  display:none;
+  padding:10px 14px;
+  border-radius:999px;
+  border:1px solid rgba(0,65,61,.18);
+  background: rgba(255,255,255,.75);
+  color: var(--text);
+  font-weight:800;
+  letter-spacing:.01em;
+  cursor:pointer;
+}
+.menu-btn:hover{ background: rgba(233,217,191,.55); border-color: rgba(0,65,61,.22); }
+
+.mobile-menu{
+  margin-top:10px;
+  border:1px solid rgba(0,65,61,.14);
+  background: rgba(255,255,255,.92);
+  border-radius: 18px;
+  box-shadow: 0 18px 44px rgba(0,0,0,.10);
+}
+.mobile-menu-inner{
+  padding: 12px;
+  display:grid;
+  gap: 8px;
+}
+.mobile-menu-title{
+  font-family: var(--font-serif);
+  font-weight:650;
+  letter-spacing: var(--tracking);
+  padding: 6px 8px 10px;
+}
+.mobile-menu a{
+  text-decoration:none;
+  padding:10px 10px;
+  border-radius: 12px;
+  font-weight:700;
+  color: var(--text);
+  background: rgba(233,217,191,.22);
+  border: 1px solid rgba(0,65,61,.10);
+}
+.mobile-menu a:hover{ background: rgba(233,217,191,.42); }
+
+/* Large tablets / small laptops */
+@media (max-width: 1100px){
+  :root{ --max: 1040px; }
+  .hero-stats{ max-width: 100%; }
+  .img-card img{ height: 480px; }
+}
+
+/* Tablets */
+@media (max-width: 860px){
+  .topbar-inner{ gap:12px; }
+  .brand-text span{ display:none; }
+  .hero-actions .btn{ width:100%; justify-content:center; }
+  .hero-actions{ gap:10px; }
+  .badges{ gap:10px; }
+  .grid-3{ grid-template-columns: 1fr; }
+  .numbers{ grid-template-columns: 1fr 1fr; }
+  .split, .split.reverse{ grid-template-columns: 1fr; }
+  .img-card img{ height: 380px; }
+}
+
+/* Mobile */
+@media (max-width: 980px){
+  .nav{ display:none !important; }
+  .menu-btn{ display:inline-flex; align-items:center; justify-content:center; }
+}
+@media (max-width: 520px){
+  .topbar-inner{ min-height: 58px; }
+  .brand-photo{ width:34px; height:34px; }
+  .btn{ padding:12px 14px; font-size:14px; }
+  .hero{
+      filter: brightness(1.06); padding: 84px 0 92px; }
+  h1{ font-size: 34px; }
+  .hero p{ font-size: 15.5px; }
+  .stat{ padding: 12px 14px; }
+  .panel{ padding: 18px; }
+  .numbers{ grid-template-columns: 1fr; }
+  .img-card img{ height: 320px; }
+}
+/* Hero mobile text flow */
+@media (max-width: 520px){
+  .hero p{
+    max-width: 42ch;
+    line-height: 1.65;
+  }
+}
+
+  </style>
+</head>
+<body>
+<header class="topbar" id="topo">
+<div class="container">
+<div class="topbar-inner">
+<a aria-label="Voltar ao topo" class="brand" href="#topo">
+<img alt="Foto de Cirlene Alexandrino" class="brand-photo" src="foto-hero-900x1200.jpg"/>
+<div class="brand-text">
+<strong>Cirlene Alexandrino</strong>
+<span>Psicóloga  CRP 06/199879</span>
+</div>
+</a>
+<nav aria-label="Navegação principal" class="nav">
+<a href="#sobre">Sobre</a>
+<a href="#para-quem">Para quem é</a>
+<a href="#servicos">Serviços</a>
+<a href="#brasileiros-no-exterior">Exterior</a>
+<a href="#duvidas">Dúvidas</a>
+<a href="#contato">Contato</a>
+</nav>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menu" class="menu-btn" type="button">Menu</button><div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+
+<a class="btn btn-accent" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Agendar</a>
+</div>
+</div>
+<div class="mobile-menu" hidden="" id="mobileMenu"><div class="mobile-menu-inner"><div class="mobile-menu-title">Navegação</div><a href="#sobre">Sobre</a><a href="#para-quem">Para quem é</a><a href="#servicos">Serviços</a><a href="#brasileiros-no-exterior">Exterior</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></div></div></div>
+</header>
+<main>
+<!-- HERO -->
+<section aria-label="Capa" class="hero">
+<div class="container">
+<div class="hero-grid">
+<div>
+<span class="eyebrow" style="background: rgba(202,147,117,.18); border-color: rgba(202,147,117,.35); color:#fff">Atendimento online e domiciliar</span>
+<div class="divider" style="background: rgba(255,255,255,.30)"></div>
+<h1>Atendimento psicológico com plano terapêutico e acolhimento.</h1>
+<p>
+              Um espaço seguro para compreender o que você sente, aliviar sofrimento e construir mudanças práticas no dia a dia.
+              Atendimento para jovens, adultos e idosos, brasileiros no&nbsp;exterior e domiciliar sob&nbsp;consulta.
+            </p>
+<div class="hero-actions">
+<a class="btn btn-accent" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Agendar pelo WhatsApp</a>
+<a class="btn btn-ghost" href="#brasileiros-no-exterior" style="color:#fff; border-color: rgba(255,255,255,.45)">Atendimento internacional</a>
+<a class="btn btn-ghost" href="#servicos" style="color:#fff; border-color: rgba(255,255,255,.45)">Ver serviços</a>
+</div>
+<div aria-label="Destaques" class="badges">
+<span class="badge">Sigilo e ética</span>
+<span class="badge">Fusos flexíveis</span>
+<span class="badge">Pacotes especiais</span>
+<span class="badge">Domiciliar sob consulta</span>
+</div>
+<div aria-label="Informações rápidas" class="hero-stats">
+<div class="stat">
+<strong>Sessões</strong>
+<span>50 a 60 minutos</span>
+</div>
+<div class="stat">
+<strong>Formatos</strong>
+<span>Online por videochamada<br/>Domiciliar sob consulta</span>
+</div>
+<div class="stat">
+<strong>Atendimento</strong>
+<span>Brasil e exterior</span>
+</div>
+</div>
+</div>
+<div></div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section aria-label="Sobre" class="section-soft" id="sobre">
+<div class="container">
+<span class="eyebrow">Sobre</span>
+<div class="divider"></div>
+<div class="split" style="margin-top:16px">
+<div class="panel">
+<h3>Como posso te ajudar</h3>
+<p>
+              Atendimento com linguagem clara, acolhimento e direção clínica. Um plano terapêutico construído junto com você,
+              com objetivos e revisões ao longo do processo.
+            </p>
+<ul>
+<li>Ansiedade, estresse e ataques de pânico</li>
+<li>Depressão e alterações do humor</li>
+<li>Luto, transições e recomeços</li>
+<li>Relacionamentos, autoestima e conflitos</li>
+<li>Dificuldades emocionais no adoecimento, incluindo oncologia</li>
+<li>Violência de gênero e apoio em situações de vulnerabilidade</li>
+</ul>
+<div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Agendar</a>
+<a class="btn btn-ghost" href="#duvidas">Dúvidas frequentes</a>
+</div>
+</div>
+<div class="img-card">
+<img alt="Ambiente de atendimento" src="consultorio-1.png"/>
+</div>
+</div>
+</div>
+</section>
+<!-- PARA QUEM -->
+<section aria-label="Para quem é" id="para-quem">
+<div class="container">
+<span class="eyebrow">Para quem é</span>
+<div class="divider"></div>
+<h2 class="section-title">Um espaço de cuidado psicológico para quem busca clareza e mudança</h2>
+<p class="lead">Acolhimento, compreensão e estratégias práticas para o seu momento de vida.</p>
+<div class="grid-3" role="list">
+<div class="card" role="listitem">
+<h3>Ansiedade e estresse</h3>
+<p>Preocupação constante, tensão, irritabilidade, insônia e sintomas físicos.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Humor e depressão</h3>
+<p>Tristeza persistente, desânimo, perda de prazer e dificuldade de rotina.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Relacionamentos</h3>
+<p>Conflitos, limites, comunicação difícil, autoestima e padrões repetitivos.</p>
+</div>
+</div>
+<div aria-label="Diferenciais" class="numbers">
+<div class="number"><b>Online</b><span>Atendimento por videochamada com orientação de privacidade.</span></div>
+<div class="number"><b>Domiciliar</b><span>Para pacientes acamados ou com limitação de mobilidade, sob consulta.</span></div>
+<div class="number"><b>Exterior</b><span>Português e conexão cultural, com flexibilidade para fusos horários.</span></div>
+<div class="number"><b>Pacotes</b><span>Condições especiais para acompanhamento contínuo. Consulte valores.</span></div>
+</div>
+</div>
+</section>
+<!-- SERVIÇOS -->
+<section aria-label="Serviços" class="section-soft" id="servicos">
+<div class="container">
+<span class="eyebrow">Serviços</span>
+<div class="divider"></div>
+<h2 class="section-title">Modalidades de atendimento</h2>
+<p class="lead">Valores e pacotes especiais são informados diretamente no contato.</p>
+<div class="grid-3" role="list">
+<div class="card" role="listitem">
+<h3>Psicoterapia online</h3>
+<p>Atendimento por videochamada. Plano terapêutico, acompanhamento e revisões ao longo do processo.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Apoio em luto e transições</h3>
+<p>Para atravessar perdas e reorganizar a vida com respeito ao seu ritmo e à sua história.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Atendimento domiciliar</h3>
+<p>Para pacientes acamados ou com limitação de mobilidade. Consulte valores para esta modalidade.</p>
+</div>
+</div>
+<div class="split reverse">
+<div class="img-card">
+<img alt="Consultório, ambiente de atendimento (imagem espelhada)" class="mirror" src="consultorio-2.png"/>
+</div>
+<div class="panel">
+<h3>Pacotes especiais</h3>
+<p>
+              Para acompanhamento contínuo, ofereço pacotes com condições especiais.
+              Para saber opções e valores, me chame no WhatsApp.
+            </p>
+<div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Consultar pacotes</a>
+<a class="btn btn-ghost" href="#contato">Falar comigo</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERNACIONAL -->
+<section aria-label="Brasileiros no exterior" id="brasileiros-no-exterior">
+<div class="container">
+<span class="eyebrow">Internacional</span>
+<div class="divider"></div>
+<h2 class="section-title">Atendimento para brasileiros no exterior</h2>
+<p class="lead">
+          Terapia em português para expressão emocional mais precisa, conexão cultural e atendimento compatível com diferentes fusos.
+        </p>
+<div class="grid-3" role="list">
+<div class="card" role="listitem">
+<h3>Terapia na língua materna</h3>
+<p>Mesmo falando o idioma local, sentimentos e nuances tendem a ser melhor expressos em português.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Fusos flexíveis</h3>
+<p>Atendimento compatível com diferentes fusos, permitindo noites e fins de semana quando necessário.</p>
+</div>
+<div class="card" role="listitem">
+<h3>Segurança e sigilo</h3>
+<p>Uso de plataformas seguras, preservando privacidade e compromisso ético.</p>
+</div>
+</div>
+<div class="split" style="margin-top:26px">
+<div class="panel">
+<h3>Apoio a momentos específicos</h3>
+<ul>
+<li>Luto migratório e luto da carreira: perdas de status, recomeços e adaptação profissional</li>
+<li>Famílias e casais no exterior: mediação de conflitos e pressões da vida imigratória</li>
+</ul>
+<div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Agendar do exterior</a>
+<a class="btn btn-ghost" href="#duvidas">Ver dúvidas</a>
+</div>
+</div>
+<div class="img-card">
+<img alt="Ambiente de atendimento" src="consultorio-3.png"/>
+</div>
+</div>
+</div>
+</section>
+<!-- AGENDAMENTO -->
+<section aria-label="Agendamento" class="section-soft" id="agendamento">
+<div class="container">
+<span class="eyebrow">Agendamento</span>
+<div class="divider"></div>
+<h2 class="section-title">Agende pelo WhatsApp</h2>
+<p class="lead">
+          Informe suas preferências de dia e horário e eu envio as opções disponíveis.
+          Se estiver no exterior, inclua seu fuso horário.
+        </p>
+<div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Agendar agora</a>
+<a class="btn btn-ghost" href="#contato">Outras formas de contato</a>
+</div>
+<div class="panel" style="margin-top:16px">
+<h3 style="margin:0 0 10px">Para agilizar</h3>
+<p>Envie: Quero agendar | online ou domiciliar | cidade ou país | três opções de horário.</p>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section aria-label="Dúvidas frequentes" id="duvidas">
+<div class="container">
+<span class="eyebrow">Dúvidas</span>
+<div class="divider"></div>
+<h2 class="section-title">Perguntas frequentes</h2>
+<p class="lead">Se não encontrar sua pergunta, me chame no WhatsApp.</p>
+<div class="faq">
+<details>
+<summary>Como funciona o agendamento?<span aria-hidden="true">+</span></summary>
+<p>O agendamento é feito pelo WhatsApp. Você me diz suas preferências de dia e horário (e o fuso, se estiver no exterior) e eu te envio as opções disponíveis.</p>
+</details>
+<details>
+<summary>O atendimento é apenas online?<span aria-hidden="true">+</span></summary>
+<p>O atendimento principal é online. Também realizo atendimento domiciliar para pacientes acamados ou com limitação de mobilidade, sob consulta.</p>
+</details>
+<details>
+<summary>Qual a duração das sessões?<span aria-hidden="true">+</span></summary>
+<p>Entre 50 e 60 minutos.</p>
+</details>
+<details>
+<summary>Você atende brasileiros no exterior?<span aria-hidden="true">+</span></summary>
+<p>Sim. Há flexibilidade para fusos e o atendimento em português facilita expressão emocional e conexão cultural.</p>
+</details>
+<details>
+<summary>Você trabalha com pacotes?<span aria-hidden="true">+</span></summary>
+<p>Sim. Existem pacotes com condições especiais para acompanhamento. Consulte valores pelo WhatsApp.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- CONTATO -->
+<section aria-label="Contato" class="section-soft" id="contato">
+<div class="container">
+<span class="eyebrow">Contato</span>
+<div class="divider"></div>
+<h2 class="section-title">Fale comigo</h2>
+<p class="lead">Escolha a forma mais prática para você.</p>
+<div class="split" style="margin-top:16px">
+<div class="panel">
+<h3>WhatsApp</h3>
+<p>Para agendar, tirar dúvidas e consultar valores e pacotes.</p>
+<div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="https://wa.me/5511961238192" rel="noopener" target="_blank">Abrir WhatsApp</a>
+<a class="btn btn-ghost" href="#agendamento">Agendamento</a>
+</div>
+<div style="margin-top:18px; color:var(--muted); font-size:14px; line-height: var(--lh)">
+<div><strong style="color:var(--text)">E-mail:</strong> <a href="mailto:psi.cirlenealexandrino@gmail.com">psi.cirlenealexandrino@gmail.com</a></div>
+<div style="margin-top:8px"><strong style="color:var(--text)">Instagram:</strong> <a href="https://www.instagram.com/psi.cirlenealexandrino/" rel="noopener" target="_blank">@psi.cirlenealexandrino</a></div>
+</div>
+<div style="margin-top:18px; background: rgba(233,217,191,.45); border: 1px solid rgba(0,65,61,.18); padding:14px 16px; border-radius: 16px; font-size: 13px; line-height:1.6">
+              Este site é informativo e não substitui atendimento de urgência. Em caso de risco imediato, procure um serviço de emergência da sua cidade.
+            </div>
+<div style="margin-top:14px; color: rgba(0,65,61,.55); font-size:12px">
+              Build: v13-2026-02-27 06:12:24
+            </div>
+</div>
+<!-- Última foto do site: consultorio-1 -->
+<div class="img-card">
+<img alt="Consultório" src="consultorio-4.png"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+    © <span id="year"></span> Cirlene Alexandrino  Psicóloga  CRP 06/199879
+  </footer>
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll("details").forEach((d) => {
+      d.addEventListener("toggle", () => {
+        const s = d.querySelector("summary span[aria-hidden='true']");
+        if(!s) return;
+        s.textContent = d.open ? "-" : "+";
+      });
+    });
+  
+
+    // Mobile menu toggle
+    (function(){
+      const btn = document.querySelector('.menu-btn');
+      const menu = document.getElementById('mobileMenu');
+      if(!btn || !menu) return;
+      btn.addEventListener('click', () => {
+        const isOpen = !menu.hasAttribute('hidden');
+        if(isOpen){
+          menu.setAttribute('hidden','');
+          btn.setAttribute('aria-expanded','false');
+        } else {
+          menu.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded','true');
+        }
+      });
+      // Close on navigation click
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        menu.setAttribute('hidden','');
+        btn.setAttribute('aria-expanded','false');
+      }));
+    })();
+</script>
+</body>
+</html>
